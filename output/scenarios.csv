@@ -1,0 +1,10 @@
+policy,response,fee_revenue,stores_paying,stores_changing,stops_avoided,stop_cost_saved,total_benefit,stores_over_2pct,purchases_over_2pct
+"A: $1,000 minimum, $45 fee",No change,762855.0,539,0,0,0.0,762855.0,135,8624971.259999998
+"A: $1,000 minimum, $45 fee",Expected,508065.0,539,151,3725,242125.0,750190.0,45,2405755.9300000006
+"A: $1,000 minimum, $45 fee",Strong,294630.0,523,269,6868,446420.0,741050.0,4,181685.08000000002
+"B: $1,500 minimum, $35 fee",No change,868040.0,541,0,0,0.0,868040.0,165,11090960.91
+"B: $1,500 minimum, $35 fee",Expected,570085.0,541,178,5148,334620.0,904705.0,53,2826520.49
+"B: $1,500 minimum, $35 fee",Strong,336640.0,538,294,9038,587470.0,924110.0,7,323843.14
+C: $15 per delivery,No change,873555.0,581,0,0,0.0,873555.0,92,5169054.429999999
+C: $15 per delivery,Expected,808455.0,581,127,1302,84630.0,893085.0,62,2928002.79
+C: $15 per delivery,Strong,716955.0,581,296,3132,203580.0,920535.0,35,1325511.4899999998
